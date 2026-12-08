@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1226">
+  <meta name="description" content="Tecendo a manhã: experiência interativa sobre o poema de João Cabral de Melo Neto. Animação, quiz e reflexão sobre tecnologia — projeto escolar.">
+  <title>Tecendo a manhã: experiência interativa</title>
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/animacao.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+</head>
+<body>
+  <a class="pular-para-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ===== CABEÇALHO / NAVEGAÇÃO ===== -->
+  <header class="cabecalho" id="cabecalho">
+    <div class="container cabecalho__interno">
+      <a class="marca" href="#abertura" aria-label="Tecendo a manhã — voltar à abertura">
+        <span class="marca__sigla" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span class="marca__nome">Tecendo a manhã</span>
+      </a>
+
+      <button class="menu-botao" id="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+        <span class="menu-botao__linhas" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="navegacao" id="menu-principal" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#poema">O poema</a></li>
+          <li><a href="#experiencia">Experiência</a></li>
+          <li><a href="#quiz">Quiz</a></li>
+          <li><a href="#tecnologia">Tecnologia</a></li>
+          <li><a href="#creditos">Créditos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ===== 01. ABERTURA ===== -->
+    <section class="abertura" id="abertura" aria-labelledby="titulo-abertura">
+      <div class="abertura__ceu" aria-hidden="true">
+        <div class="abertura__estrelas"></div>
+        <div class="abertura__astro"></div>
+        <div class="abertura__arco"></div>
+      </div>
+
+      <div class="container abertura__conteudo">
+        <p class="sobrelinha">
+          <span class="sobrelinha__traco" aria-hidden="true"></span>
+          Seminário criativo · Língua Portuguesa · 3ª série do EM
+        </p>
+
+        <h1 class="abertura__titulo" id="titulo-abertura">
+          Tecendo a manhã<span class="abertura__dois-pontos" aria-hidden="true">:</span>
+          <em>experiência interativa</em>
+        </h1>
+
+        <p class="abertura__obra">
+          João Cabral de Melo Neto
+          <span aria-hidden="true">·</span>
+          <cite>A educação pela pedra</cite> (1966)
+        </p>
+
+        <p class="abertura__convite">
+          A manhã não nasce pronta. Ela se faz quando um grito encontra outro.
+          Teça fios, atravesse o céu e veja o dia raiar.
+        </p>
+
+        <div class="abertura__acoes">
+          <a class="botao botao--dourado" href="#experiencia">Começar a tecer</a>
+          <a class="botao botao--contorno" href="#quiz">Ir para o quiz</a>
+        </div>
+
+        <p class="aviso aviso--abertura">
+          Experiência criada para fins escolares. Leia o poema completo na edição
+          indicada pelo professor.
+        </p>
+
+        <p class="abertura__meta">
+          Grupo 6 · <span>#ModernismoDigital</span> · Experiência digital do perfil fictício
+        </p>
+      </div>
+
+      <a class="rolar" href="#poema" aria-label="Rolar para a seção Entenda o poema">
+        <span aria-hidden="true">↓</span> descer
+      </a>
+    </section>
+
+    <!-- ===== 02. ENTENDA O POEMA ===== -->
+    <section class="secao secao--creme" id="poema" aria-labelledby="titulo-poema">
+      <div class="container">
+        <header class="secao__cabecalho" data-revelar>
+          <p class="rotulo"><span class="rotulo__num">02</span> Entenda o poema</p>
+          <h2 id="titulo-poema">Uma manhã feita de gritos que se entregam</h2>
+          <p class="secao__linha-fina">
+            Uma leitura curta para orientar a experiência. Ela não substitui o poema:
+            leia o texto completo na edição indicada pelo professor.
+          </p>
+        </header>
+
+        <div class="poema__grade">
+          <aside class="ficha" data-revelar aria-labelledby="ficha-titulo">
+            <p class="rotulo rotulo--claro rotulo--pequeno">O autor</p>
+            <h3 id="ficha-titulo">João Cabral de Melo Neto</h3>
+
+            <dl class="fatos">
+              <div>
+                <dt>Ofício</dt>
+                <dd>Poeta e diplomata</dd>
+              </div>
+              <div>
+                <dt>Nascimento</dt>
+                <dd>Recife (PE), 1920</dd>
+              </div>
+              <div>
+                <dt>Morte</dt>
+                <dd>Rio de Janeiro, 1999</dd>
+              </div>
+              <div>
+                <dt>Contexto</dt>
+                <dd>Poesia pós-1945 / Geração de 45</dd>
+              </div>
+              <div>
+                <dt>Academia</dt>
+                <dd>Membro da Academia Brasileira de Letras</dd>
+              </div>
+            </dl>
+
+            <p class="ficha__texto">
+              Sua poesia é reconhecida pela construção rigorosa, pela imagem concreta
+              e pela recusa do sentimentalismo. O olhar sobre o Nordeste e sobre o
+              trabalho humano aparece em vários de seus livros, sempre com precisão
+              e distância crítica.
+            </p>
+          </aside>
+
+          <div class="poema__leitura">
+            <article class="ideia" data-revelar>
+              <h3>A ideia central</h3>
+              <p>
+                Em <cite>Tecendo a manhã</cite>, a manhã não é um presente que cai do céu:
+                é uma teia que se constrói. Um galo sozinho não a tece; ele precisa que
+                outro apanhe seu grito e o lance adiante. Os fios de sol dos gritos se
+                cruzam até erguer o dia.
+              </p>
+              <p>
+                O poema transforma o amanhecer em <strong>trabalho coletivo</strong> —
+                uma imagem para pensar também a vida em sociedade e a importância de
+                cada voz na construção do que é comum.
+              </p>
+            </article>
+
+            <figure class="citacao" data-revelar>
+              <span class="citacao__aspas" aria-hidden="true">“</span>
+              <blockquote>
+                <p>Um galo sozinho não tece uma manhã:<br>
+                ele precisará sempre de outros galos.</p>
+              </blockquote>
+              <figcaption>
+                João Cabral de Melo Neto, <cite>A educação pela pedra</cite> (1966).
+              </figcaption>
+              <p class="edicao">
+                <span class="edicao__rotulo">Referência da edição consultada:</span>
+                <mark class="preencher">[PREENCHER PELO GRUPO]</mark>
+              </p>
+              <p class="citacao__nota">
+                Confira a grafia, a pontuação e a página na edição usada pelo grupo.
+              </p>
+            </figure>
+
+            <div class="tracos" data-revelar>
+              <h3>Traços de estilo</h3>
+              <ul>
+                <li>
+                  <span class="tracos__num" aria-hidden="true">01</span>
+                  <h4>Construção rigorosa</h4>
+                  <p>Versos encadeados, repetições e precisão: o poema funciona como uma engrenagem.</p>
+                </li>
+                <li>
+                  <span class="tracos__num" aria-hidden="true">02</span>
+                  <h4>Linguagem concreta</h4>
+                  <p>Imagens materiais — fios, teia, tenda — em vez de abstrações vagas.</p>
+                </li>
+                <li>
+                  <span class="tracos__num" aria-hidden="true">03</span>
+                  <h4>Anti-sentimental</h4>
+                  <p>O eu lírico não confessa emoções: observa e constrói o objeto do poema.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 03. EXPERIÊNCIA INTERATIVA ===== -->
+    <section class="secao secao--noite" id="experiencia" aria-labelledby="titulo-experiencia">
+      <div class="container">
+        <header class="secao__cabecalho secao__cabecalho--claro" data-revelar>
+          <p class="rotulo rotulo--claro"><span class="rotulo__num">03</span> A peça principal</p>
+          <h2 id="titulo-experiencia">Teça a manhã</h2>
+          <p class="secao__linha-fina">
+            Clique ou toque no céu para lançar o grito de um galo. Cada grito vira um fio;
+            quanto mais fios se entrelaçam, mais o dia amanhece.
+          </p>
+        </header>
+
+        <div class="experiencia__grade">
+          <div class="palco" id="palco" tabindex="0" role="button"
+               aria-label="Palco interativo. Pressione Espaço ou Enter, ou clique, para lançar o grito de um galo e criar um fio."
+               aria-describedby="descricao-cena">
+            <canvas id="ceu" aria-hidden="true">
+              Seu navegador não exibe o canvas. A descrição textual da cena aparece logo abaixo.
+            </canvas>
+            <p class="palco__dica" id="palco-dica">
+              Toque no céu para lançar o primeiro grito
+              <span aria-hidden="true">·</span>
+              <span class="palco__tecla">Espaço</span> também funciona
+            </p>
+          </div>
+
+          <aside class="painel" aria-label="Medidor da manhã construída">
+            <div class="medidor">
+              <div class="medidor__topo">
+                <span>Manhã construída</span>
+                <strong id="medidor-pct">0%</strong>
+              </div>
+              <div class="barra" id="medidor-barra" role="progressbar"
+                   aria-label="Manhã construída" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span class="barra__preenchimento" id="medidor-fill"></span>
+              </div>
+              <div class="medidor__dados">
+                <span><strong id="medidor-fios">0</strong> de 8 galos</span>
+                <span>luz: <strong id="medidor-luz">0%</strong></span>
+              </div>
+            </div>
+
+            <p class="painel__mensagem" id="mensagem" role="status" aria-live="polite">
+              Nenhum grito lançado ainda. Clique no céu para começar a tecer.
+            </p>
+
+            <div class="painel__acoes">
+              <button class="botao botao--dourado botao--largo" id="btn-grito" type="button">
+                Lançar grito de galo
+                <span class="atalho" aria-hidden="true">Espaço</span>
+              </button>
+              <button class="botao botao--fantasma botao--largo" id="btn-reiniciar" type="button">
+                Reiniciar
+              </button>
+            </div>
+          </aside>
+        </div>
+
+        <p class="legenda-cena" id="descricao-cena">
+          Cena noturna: céu azul-escuro com estrelas, horizonte baixo e nenhum galo no poleiro.
+          Nenhum fio foi lançado.
+        </p>
+
+        <div class="final" id="final" hidden>
+          <p class="rotulo rotulo--claro rotulo--pequeno">Manhã completa</p>
+          <p class="final__frase">
+            Nenhum grito basta sozinho: a manhã nasce do encontro entre vozes.
+            Tecer o dia é aprender a depender uns dos outros.
+          </p>
+        </div>
+
+        <p class="nota-tecnica">
+          A cena é desenhada em <code>&lt;canvas&gt;</code> com JavaScript puro e respeita
+          a preferência do sistema por menos movimento.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== 04. QUIZ ===== -->
+    <section class="secao secao--creme" id="quiz" aria-labelledby="titulo-quiz">
+      <div class="container container--estreito">
+        <header class="secao__cabecalho" data-revelar>
+          <p class="rotulo"><span class="rotulo__num">04</span> Quiz</p>
+          <h2 id="titulo-quiz">Seis fios para testar a leitura</h2>
+          <p class="secao__linha-fina">
+            Seis perguntas sobre o autor e o poema. A ordem das alternativas muda a cada
+            tentativa. Use <kbd>Tab</kbd> e <kbd>Enter</kbd> para navegar pelo teclado.
+          </p>
+        </header>
+
+        <div class="quiz" id="quiz" data-revelar>
+          <noscript>
+            <p class="quiz__noscript">
+              O quiz precisa de JavaScript para funcionar. Ative o JavaScript no navegador
+              ou responda às perguntas oralmente durante a apresentação.
+            </p>
+          </noscript>
+
+          <div class="quiz__topo">
+            <p class="quiz__contador" id="quiz-contador">Pergunta 1 de 6</p>
+            <div class="barra barra--quiz" id="quiz-barra" role="progressbar"
+                 aria-label="Progresso do quiz" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0">
+              <span class="barra__preenchimento" id="quiz-fill"></span>
+            </div>
+          </div>
+
+          <div id="quiz-palco"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 05. TECNOLOGIA ===== -->
+    <section class="secao secao--papel" id="tecnologia" aria-labelledby="titulo-tecnologia">
+      <div class="container">
+        <header class="secao__cabecalho" data-revelar>
+          <p class="rotulo"><span class="rotulo__num">05</span> Tecnologia interpreta a obra</p>
+          <h2 id="titulo-tecnologia">Como o código conta essa história</h2>
+          <p class="secao__linha-fina">
+            Cada escolha técnica desta página foi pensada para traduzir a ideia central do
+            poema: uma manhã construída por muitos.
+          </p>
+        </header>
+
+        <div class="tecnologia__grade">
+          <article class="tec-card" data-revelar>
+            <span class="tec-card__num" aria-hidden="true">01</span>
+            <h3>Eventos de clique</h3>
+            <p>
+              Cada clique ou toque dispara uma função. No código, ela cria um novo
+              objeto <code>fio</code> — é o grito do galo virando dado.
+            </p>
+          </article>
+
+          <article class="tec-card" data-revelar>
+            <span class="tec-card__num" aria-hidden="true">02</span>
+            <h3>Estado do programa</h3>
+            <p>
+              O programa guarda quantos fios existem. Esse número é o <strong>estado</strong>:
+              a barra, a luz, as mensagens e o painel ao lado são recalculados a partir dele.
+            </p>
+          </article>
+
+          <article class="tec-card" data-revelar>
+            <span class="tec-card__num" aria-hidden="true">03</span>
+            <h3>Laço e animação</h3>
+            <p>
+              Uma função de animação é chamada repetidamente pelo navegador
+              (<code>requestAnimationFrame</code>). A cada quadro, os fios crescem e a cena
+              é redesenhada, como quem passa a lançadeira no tear.
+            </p>
+          </article>
+
+          <article class="tec-card" data-revelar>
+            <span class="tec-card__num" aria-hidden="true">04</span>
+            <h3>Cor e luz</h3>
+            <p>
+              As cores são interpoladas por variáveis. Quanto maior o progresso, mais a
+              paleta sai do azul-noite e chega ao dourado — e o sol sobe no horizonte.
+            </p>
+          </article>
+
+          <article class="tec-card" data-revelar>
+            <span class="tec-card__num" aria-hidden="true">05</span>
+            <h3>HTML semântico e acessibilidade</h3>
+            <p>
+              Títulos, botões de verdade, foco visível, descrição textual da cena e respeito
+              a <code>prefers-reduced-motion</code>. A manhã é de todos: a experiência também.
+            </p>
+          </article>
+
+          <aside class="estado" data-revelar aria-labelledby="estado-titulo">
+            <p class="estado__titulo" id="estado-titulo">
+              <span class="estado__ponto" aria-hidden="true"></span>
+              estado do programa
+            </p>
+            <dl class="estado__lista">
+              <div>
+                <dt>fios (galos)</dt>
+                <dd><span data-estado="fios">0</span> / 8</dd>
+              </div>
+              <div>
+                <dt>nível de luz</dt>
+                <dd><span data-estado="luz">0</span>%</dd>
+              </div>
+              <div>
+                <dt>manhã</dt>
+                <dd><span data-estado="status">não iniciada</span></dd>
+              </div>
+            </dl>
+            <div class="estado__barra" aria-hidden="true">
+              <span data-estado="barra"></span>
+            </div>
+            <p class="estado__nota">
+              Atualiza em tempo real, conforme você tece.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 06. CRÉDITOS ===== -->
+  <footer class="rodape" id="creditos" aria-labelledby="titulo-creditos">
+    <div class="container">
+      <header class="rodape__cabecalho" data-revelar>
+        <p class="rotulo rotulo--claro"><span class="rotulo__num">06</span> Sobre o projeto</p>
+        <h2 id="titulo-creditos">Créditos</h2>
+        <p class="aviso aviso--rodape">
+          Experiência criada para fins escolares. Citações atribuídas à obra. Falas
+          inventadas, se houver, estão marcadas como ficcionais.
+        </p>
+      </header>
+
+      <div class="creditos" data-revelar>
+        <div class="creditos__bloco">
+          <h3>Realização</h3>
+          <ul class="creditos__lista">
+            <li><span>Integrantes do grupo</span> <mark class="preencher preencher--escuro">[PREENCHER]</mark></li>
+            <li><span>Turma</span> <mark class="preencher preencher--escuro">[PREENCHER]</mark></li>
+            <li><span>Professora</span> <mark class="preencher preencher--escuro">[PREENCHER]</mark></li>
+          </ul>
+        </div>
+
+        <div class="creditos__bloco">
+          <h3>Instituição</h3>
+          <ul class="creditos__lista">
+            <li><span>Escola</span> <mark class="preencher preencher--escuro">[PREENCHER]</mark></li>
+            <li><span>Disciplina</span> Língua Portuguesa</li>
+            <li><span>Projeto</span> Modernistas no Feed · Grupo 6</li>
+          </ul>
+        </div>
+
+        <div class="creditos__bloco">
+          <h3>Leitura e referências</h3>
+          <ul class="creditos__lista">
+            <li><span>Obra</span> <cite>Tecendo a manhã</cite>, em <cite>A educação pela pedra</cite> (1966)</li>
+            <li><span>Edição consultada</span> <mark class="preencher preencher--escuro">[PREENCHER]</mark></li>
+            <li><span>Referências / bibliografia</span> <mark class="preencher preencher--escuro">[PREENCHER]</mark></li>
+          </ul>
+        </div>
+
+        <div class="creditos__bloco">
+          <h3>Acesso e QR Code</h3>
+          <p class="creditos__texto">
+            Link do site publicado:
+            <mark class="preencher preencher--escuro">[PREENCHER APÓS PUBLICAR]</mark>
+          </p>
+          <p class="creditos__texto">
+            O QR Code não está incluído nesta página. O grupo deve gerá-lo com o link do
+            GitHub Pages, por outra ferramenta, e usá-lo na apresentação.
+          </p>
+        </div>
+      </div>
+
+      <p class="rodape__nota">
+        Esta é a experiência digital interativa do perfil fictício. Não há login, coleta de
+        dados pessoais, envio de informações nem cookies. As citações são atribuídas à obra;
+        qualquer fala inventada que venha a ser incluída deve ser marcada como ficcional.
+      </p>
+
+      <div class="rodape__base">
+        <p>Tecendo a manhã · experiência interativa · <span>#ModernismoDigital</span></p>
+        <a href="#abertura">Voltar ao início <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
