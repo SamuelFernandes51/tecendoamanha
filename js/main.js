@@ -1,5 +1,5 @@
 /* =========================================================
-   main.js — navegação, cabeçalho, revelações e painel técnico.
+   main.js — navegação, cabeçalho, revelações.
    JavaScript puro. Nenhuma dependência externa.
    ========================================================= */
 (function () {
@@ -112,7 +112,7 @@
   }
 
   const secoesObservadas = document.querySelectorAll(
-    "#abertura, #poema, #experiencia, #quiz, #tecnologia, #creditos"
+    "#abertura, #poema, #quiz, #tecnologia"
   );
 
   if ("IntersectionObserver" in window && secoesObservadas.length) {
@@ -153,38 +153,4 @@
       observadorRevelar.observe(elemento);
     });
   }
-
-  /* ---------- Painel técnico: espelha o estado da animação ---------- */
-  const estadoFios = document.querySelector('[data-estado="fios"]');
-  const estadoLuz = document.querySelector('[data-estado="luz"]');
-  const estadoStatus = document.querySelector('[data-estado="status"]');
-  const estadoBarra = document.querySelector('[data-estado="barra"]');
-
-  function pintarPainelTecnico(detalhe) {
-    if (!detalhe) return;
-    const fios = Number(detalhe.fios) || 0;
-    const total = Number(detalhe.total) || 8;
-    const luz = Math.max(0, Math.min(100, Number(detalhe.luz) || 0));
-
-    if (estadoFios) estadoFios.textContent = String(fios);
-    if (estadoLuz) estadoLuz.textContent = String(Math.round(luz));
-    if (estadoBarra) estadoBarra.style.width = luz + "%";
-    if (estadoStatus) {
-      if (detalhe.completo) {
-        estadoStatus.textContent = "completa";
-      } else if (fios === 0) {
-        estadoStatus.textContent = "não iniciada";
-      } else {
-        estadoStatus.textContent = "em construção · " + fios + "/" + total;
-      }
-    }
-  }
-
-  // A animação dispara "manha:update" sempre que o estado muda.
-  document.addEventListener("manha:update", function (evento) {
-    pintarPainelTecnico(evento.detail);
-  });
-
-  // Estado inicial, caso o evento já tenha sido disparado.
-  pintarPainelTecnico({ fios: 0, total: 8, luz: 0, completo: false });
 })();

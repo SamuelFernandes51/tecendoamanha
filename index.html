@@ -4,13 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0b1226">
-  <meta name="description" content="Tecendo a manhã: experiência interativa sobre o poema de João Cabral de Melo Neto. Animação, quiz e reflexão sobre tecnologia — projeto escolar.">
+  <meta name="description" content="Tecendo a manhã: experiência interativa sobre o poema de João Cabral de Melo Neto. Leitura, quiz e reflexão sobre tecnologia — projeto escolar.">
   <title>Tecendo a manhã: experiência interativa</title>
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
-  <script src="js/animacao.js" defer></script>
   <script src="js/quiz.js" defer></script>
 </head>
 <body>
@@ -33,10 +32,8 @@
       <nav class="navegacao" id="menu-principal" aria-label="Navegação principal">
         <ul>
           <li><a href="#poema">O poema</a></li>
-          <li><a href="#experiencia">Experiência</a></li>
           <li><a href="#quiz">Quiz</a></li>
           <li><a href="#tecnologia">Tecnologia</a></li>
-          <li><a href="#creditos">Créditos</a></li>
         </ul>
       </nav>
     </div>
@@ -71,11 +68,11 @@
 
         <p class="abertura__convite">
           A manhã não nasce pronta. Ela se faz quando um grito encontra outro.
-          Teça fios, atravesse o céu e veja o dia raiar.
+          Leia o poema, teste o que aprendeu e veja como o código pode contar essa história.
         </p>
 
         <div class="abertura__acoes">
-          <a class="botao botao--dourado" href="#experiencia">Começar a tecer</a>
+          <a class="botao botao--dourado" href="#poema">Começar pelo poema</a>
           <a class="botao botao--contorno" href="#quiz">Ir para o quiz</a>
         </div>
 
@@ -85,7 +82,8 @@
         </p>
 
         <p class="abertura__meta">
-          Grupo 6 · <span>#ModernismoDigital</span> · Experiência digital do perfil fictício
+          Grupo 6 · Samuel, Lívia, Claudson, Luan e Ray Batista ·
+          <span>#ModernismoDigital</span>
         </p>
       </div>
 
@@ -167,13 +165,6 @@
               <figcaption>
                 João Cabral de Melo Neto, <cite>A educação pela pedra</cite> (1966).
               </figcaption>
-              <p class="edicao">
-                <span class="edicao__rotulo">Referência da edição consultada:</span>
-                <mark class="preencher">[PREENCHER PELO GRUPO]</mark>
-              </p>
-              <p class="citacao__nota">
-                Confira a grafia, a pontuação e a página na edição usada pelo grupo.
-              </p>
             </figure>
 
             <div class="tracos" data-revelar>
@@ -201,89 +192,11 @@
       </div>
     </section>
 
-    <!-- ===== 03. EXPERIÊNCIA INTERATIVA ===== -->
-    <section class="secao secao--noite" id="experiencia" aria-labelledby="titulo-experiencia">
-      <div class="container">
-        <header class="secao__cabecalho secao__cabecalho--claro" data-revelar>
-          <p class="rotulo rotulo--claro"><span class="rotulo__num">03</span> A peça principal</p>
-          <h2 id="titulo-experiencia">Teça a manhã</h2>
-          <p class="secao__linha-fina">
-            Clique ou toque no céu para lançar o grito de um galo. Cada grito vira um fio;
-            quanto mais fios se entrelaçam, mais o dia amanhece.
-          </p>
-        </header>
-
-        <div class="experiencia__grade">
-          <div class="palco" id="palco" tabindex="0" role="button"
-               aria-label="Palco interativo. Pressione Espaço ou Enter, ou clique, para lançar o grito de um galo e criar um fio."
-               aria-describedby="descricao-cena">
-            <canvas id="ceu" aria-hidden="true">
-              Seu navegador não exibe o canvas. A descrição textual da cena aparece logo abaixo.
-            </canvas>
-            <p class="palco__dica" id="palco-dica">
-              Toque no céu para lançar o primeiro grito
-              <span aria-hidden="true">·</span>
-              <span class="palco__tecla">Espaço</span> também funciona
-            </p>
-          </div>
-
-          <aside class="painel" aria-label="Medidor da manhã construída">
-            <div class="medidor">
-              <div class="medidor__topo">
-                <span>Manhã construída</span>
-                <strong id="medidor-pct">0%</strong>
-              </div>
-              <div class="barra" id="medidor-barra" role="progressbar"
-                   aria-label="Manhã construída" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-                <span class="barra__preenchimento" id="medidor-fill"></span>
-              </div>
-              <div class="medidor__dados">
-                <span><strong id="medidor-fios">0</strong> de 8 galos</span>
-                <span>luz: <strong id="medidor-luz">0%</strong></span>
-              </div>
-            </div>
-
-            <p class="painel__mensagem" id="mensagem" role="status" aria-live="polite">
-              Nenhum grito lançado ainda. Clique no céu para começar a tecer.
-            </p>
-
-            <div class="painel__acoes">
-              <button class="botao botao--dourado botao--largo" id="btn-grito" type="button">
-                Lançar grito de galo
-                <span class="atalho" aria-hidden="true">Espaço</span>
-              </button>
-              <button class="botao botao--fantasma botao--largo" id="btn-reiniciar" type="button">
-                Reiniciar
-              </button>
-            </div>
-          </aside>
-        </div>
-
-        <p class="legenda-cena" id="descricao-cena">
-          Cena noturna: céu azul-escuro com estrelas, horizonte baixo e nenhum galo no poleiro.
-          Nenhum fio foi lançado.
-        </p>
-
-        <div class="final" id="final" hidden>
-          <p class="rotulo rotulo--claro rotulo--pequeno">Manhã completa</p>
-          <p class="final__frase">
-            Nenhum grito basta sozinho: a manhã nasce do encontro entre vozes.
-            Tecer o dia é aprender a depender uns dos outros.
-          </p>
-        </div>
-
-        <p class="nota-tecnica">
-          A cena é desenhada em <code>&lt;canvas&gt;</code> com JavaScript puro e respeita
-          a preferência do sistema por menos movimento.
-        </p>
-      </div>
-    </section>
-
-    <!-- ===== 04. QUIZ ===== -->
+    <!-- ===== 03. QUIZ ===== -->
     <section class="secao secao--creme" id="quiz" aria-labelledby="titulo-quiz">
       <div class="container container--estreito">
         <header class="secao__cabecalho" data-revelar>
-          <p class="rotulo"><span class="rotulo__num">04</span> Quiz</p>
+          <p class="rotulo"><span class="rotulo__num">03</span> Quiz</p>
           <h2 id="titulo-quiz">Seis fios para testar a leitura</h2>
           <p class="secao__linha-fina">
             Seis perguntas sobre o autor e o poema. A ordem das alternativas muda a cada
@@ -291,7 +204,7 @@
           </p>
         </header>
 
-        <div class="quiz" id="quiz" data-revelar>
+        <div class="quiz" data-revelar>
           <noscript>
             <p class="quiz__noscript">
               O quiz precisa de JavaScript para funcionar. Ative o JavaScript no navegador
@@ -312,148 +225,87 @@
       </div>
     </section>
 
-    <!-- ===== 05. TECNOLOGIA ===== -->
+    <!-- ===== 04. TECNOLOGIA ===== -->
     <section class="secao secao--papel" id="tecnologia" aria-labelledby="titulo-tecnologia">
       <div class="container">
         <header class="secao__cabecalho" data-revelar>
-          <p class="rotulo"><span class="rotulo__num">05</span> Tecnologia interpreta a obra</p>
-          <h2 id="titulo-tecnologia">Como o código conta essa história</h2>
+          <p class="rotulo"><span class="rotulo__num">04</span> Tecnologia interpreta a obra</p>
+          <h2 id="titulo-tecnologia">Como o código sustenta o quiz</h2>
           <p class="secao__linha-fina">
-            Cada escolha técnica desta página foi pensada para traduzir a ideia central do
-            poema: uma manhã construída por muitos.
+            O quiz é feito com JavaScript puro: perguntas guardadas como dados,
+            alternativas sorteadas e respostas que atualizam a tela sem recarregar.
           </p>
         </header>
 
         <div class="tecnologia__grade">
           <article class="tec-card" data-revelar>
             <span class="tec-card__num" aria-hidden="true">01</span>
-            <h3>Eventos de clique</h3>
+            <h3>Perguntas como dados</h3>
             <p>
-              Cada clique ou toque dispara uma função. No código, ela cria um novo
-              objeto <code>fio</code> — é o grito do galo virando dado.
+              Cada pergunta é um objeto com enunciado, alternativas, resposta correta
+              e explicação. O conteúdo fica separado da interface: o código só lê a lista.
             </p>
           </article>
 
           <article class="tec-card" data-revelar>
             <span class="tec-card__num" aria-hidden="true">02</span>
-            <h3>Estado do programa</h3>
+            <h3>Alternativas sorteadas</h3>
             <p>
-              O programa guarda quantos fios existem. Esse número é o <strong>estado</strong>:
-              a barra, a luz, as mensagens e o painel ao lado são recalculados a partir dele.
+              Antes de cada pergunta, uma cópia das alternativas passa pelo algoritmo
+              <strong>Fisher–Yates</strong>. A ordem muda a cada tentativa, então memorizar
+              posições não resolve.
             </p>
           </article>
 
           <article class="tec-card" data-revelar>
             <span class="tec-card__num" aria-hidden="true">03</span>
-            <h3>Laço e animação</h3>
+            <h3>Estado e pontuação</h3>
             <p>
-              Uma função de animação é chamada repetidamente pelo navegador
-              (<code>requestAnimationFrame</code>). A cada quadro, os fios crescem e a cena
-              é redesenhada, como quem passa a lançadeira no tear.
+              Um objeto de <strong>estado</strong> guarda o índice da pergunta, os pontos e
+              se ela já foi respondida. O contador e a barra de progresso são recalculados
+              a partir dele.
             </p>
           </article>
 
           <article class="tec-card" data-revelar>
             <span class="tec-card__num" aria-hidden="true">04</span>
-            <h3>Cor e luz</h3>
+            <h3>Feedback imediato</h3>
             <p>
-              As cores são interpoladas por variáveis. Quanto maior o progresso, mais a
-              paleta sai do azul-noite e chega ao dourado — e o sol sobe no horizonte.
+              Ao escolher uma alternativa, a função de resposta marca a correta e a
+              escolhida, desativa as opções, mostra a explicação e libera a próxima pergunta.
             </p>
           </article>
 
           <article class="tec-card" data-revelar>
             <span class="tec-card__num" aria-hidden="true">05</span>
-            <h3>HTML semântico e acessibilidade</h3>
+            <h3>Sem recarregar a página</h3>
             <p>
-              Títulos, botões de verdade, foco visível, descrição textual da cena e respeito
-              a <code>prefers-reduced-motion</code>. A manhã é de todos: a experiência também.
+              O quiz monta e substitui elementos do <strong>DOM</strong> com JavaScript.
+              Perguntas, resultado e reinício acontecem na mesma página, sem novo carregamento.
             </p>
           </article>
 
-          <aside class="estado" data-revelar aria-labelledby="estado-titulo">
-            <p class="estado__titulo" id="estado-titulo">
-              <span class="estado__ponto" aria-hidden="true"></span>
-              estado do programa
+          <article class="tec-card" data-revelar>
+            <span class="tec-card__num" aria-hidden="true">06</span>
+            <h3>HTML semântico e acessibilidade</h3>
+            <p>
+              Botões nativos, foco visível, feedback com <code>aria-live</code> e foco levado
+              à pergunta seguinte. O quiz funciona por teclado e respeita quem prefere menos
+              movimento.
             </p>
-            <dl class="estado__lista">
-              <div>
-                <dt>fios (galos)</dt>
-                <dd><span data-estado="fios">0</span> / 8</dd>
-              </div>
-              <div>
-                <dt>nível de luz</dt>
-                <dd><span data-estado="luz">0</span>%</dd>
-              </div>
-              <div>
-                <dt>manhã</dt>
-                <dd><span data-estado="status">não iniciada</span></dd>
-              </div>
-            </dl>
-            <div class="estado__barra" aria-hidden="true">
-              <span data-estado="barra"></span>
-            </div>
-            <p class="estado__nota">
-              Atualiza em tempo real, conforme você tece.
-            </p>
-          </aside>
+          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ===== 06. CRÉDITOS ===== -->
-  <footer class="rodape" id="creditos" aria-labelledby="titulo-creditos">
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="rodape">
     <div class="container">
-      <header class="rodape__cabecalho" data-revelar>
-        <p class="rotulo rotulo--claro"><span class="rotulo__num">06</span> Sobre o projeto</p>
-        <h2 id="titulo-creditos">Créditos</h2>
-        <p class="aviso aviso--rodape">
-          Experiência criada para fins escolares. Citações atribuídas à obra. Falas
-          inventadas, se houver, estão marcadas como ficcionais.
-        </p>
-      </header>
-
-      <div class="creditos" data-revelar>
-        <div class="creditos__bloco">
-          <h3>Realização</h3>
-          <ul class="creditos__lista">
-            <li><span>Integrantes do grupo</span> <mark class="preencher preencher--escuro">[PREENCHER]</mark></li>
-            <li><span>Turma</span> <mark class="preencher preencher--escuro">[PREENCHER]</mark></li>
-            <li><span>Professora</span> <mark class="preencher preencher--escuro">[PREENCHER]</mark></li>
-          </ul>
-        </div>
-
-        <div class="creditos__bloco">
-          <h3>Instituição</h3>
-          <ul class="creditos__lista">
-            <li><span>Escola</span> <mark class="preencher preencher--escuro">[PREENCHER]</mark></li>
-            <li><span>Disciplina</span> Língua Portuguesa</li>
-            <li><span>Projeto</span> Modernistas no Feed · Grupo 6</li>
-          </ul>
-        </div>
-
-        <div class="creditos__bloco">
-          <h3>Leitura e referências</h3>
-          <ul class="creditos__lista">
-            <li><span>Obra</span> <cite>Tecendo a manhã</cite>, em <cite>A educação pela pedra</cite> (1966)</li>
-            <li><span>Edição consultada</span> <mark class="preencher preencher--escuro">[PREENCHER]</mark></li>
-            <li><span>Referências / bibliografia</span> <mark class="preencher preencher--escuro">[PREENCHER]</mark></li>
-          </ul>
-        </div>
-
-        <div class="creditos__bloco">
-          <h3>Acesso e QR Code</h3>
-          <p class="creditos__texto">
-            Link do site publicado:
-            <mark class="preencher preencher--escuro">[PREENCHER APÓS PUBLICAR]</mark>
-          </p>
-          <p class="creditos__texto">
-            O QR Code não está incluído nesta página. O grupo deve gerá-lo com o link do
-            GitHub Pages, por outra ferramenta, e usá-lo na apresentação.
-          </p>
-        </div>
-      </div>
+      <p class="aviso aviso--rodape" data-revelar>
+        Experiência criada para fins escolares. Citações atribuídas à obra. Falas
+        inventadas, se houver, estão marcadas como ficcionais.
+      </p>
 
       <p class="rodape__nota">
         Esta é a experiência digital interativa do perfil fictício. Não há login, coleta de
